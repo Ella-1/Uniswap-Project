@@ -1,19 +1,26 @@
-# Uniswap Clone
+# Uniswap-style interface
 
-This project is a simplified clone of the Uniswap interface, built with Next.js, Sanity, Tailwind CSS, and React. It allows users to swap tokens in a decentralized manner.
+A copy of the Uniswap screen, made to practise connecting a web page to a crypto wallet.
 
-## Features
+## What it does
 
-- **Token Swapping**: Swap between different ERC-20 tokens.
-- **Responsive Design**: Built with Tailwind CSS for a mobile-first, responsive layout.
-- **Decentralized**: Interacts with smart contracts on the Ethereum blockchain.
-- **Sanity CMS**: Manage content and token data through Sanity.
+- Connects to MetaMask
+- Has a form for sending an amount to an address
+- Saves user details in Sanity
 
-## Installation
+## Built with
 
-To get started with this project, clone the repository and install the dependencies:
+Next.js, ethers.js, Sanity and Tailwind CSS
+
+## Run it
 
 ```bash
-git clone https://github.com/your-username/uniswap-clone.git
-cd uniswap-clone
 npm install
+npm run dev
+```
+
+Then open http://localhost:3000.
+
+## Note
+
+This is a learning project and is not connected to Uniswap. Do not use it with real money.
